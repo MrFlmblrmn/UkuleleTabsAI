@@ -1,0 +1,13 @@
+# Полная установка с CUDA 12.4 для Demucs (Linux/Windows, NVIDIA).
+#   uv venv --python 3.10 .venv
+#   uv pip install --python .venv/bin/python -r requirements.txt
+#
+# Для машины без NVIDIA используйте requirements-cpu.txt.
+
+# Windows: этот же файл подходит, basic-pitch поставит onnxruntime.
+--extra-index-url https://download.pytorch.org/whl/cu124
+
+torch==2.6.0+cu124
+torchaudio==2.6.0+cu124
+
+-r requirements-base.txt

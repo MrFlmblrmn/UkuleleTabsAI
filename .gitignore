@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Кэш приложения: стемы Demucs, MIDI, загрузки
+.cache/
+work/
+out/
+
+# Секреты
+.streamlit/secrets.toml
+.env
+
+# ОС
+.DS_Store

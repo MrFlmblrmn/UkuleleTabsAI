@@ -1,0 +1,5 @@
+# Только дополнительные зависимости для тестов.
+# Ставится поверх основного окружения:
+#   uv pip install -r requirements.txt -r requirements-dev.txt
+#   или: uv pip install -r requirements-cpu.txt -r requirements-dev.txt
+pytest>=8.0

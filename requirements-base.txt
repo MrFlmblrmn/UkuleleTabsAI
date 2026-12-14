@@ -1,0 +1,17 @@
+# Общие зависимости (ставятся после torch).
+# Python 3.10.x — обязателен: tflite-runtime для basic-pitch не имеет
+# колёс для Python 3.12+ на всех платформах.
+
+numpy==1.26.4
+scipy==1.15.3
+librosa==0.11.0
+soundfile==0.14.0
+pretty-midi==0.2.11.post0
+basic-pitch==0.4.0
+demucs==4.1.0
+streamlit==1.65.0
+pandas==2.3.3
+
+# resampy (зависимость basic-pitch) импортирует pkg_resources,
+# который удалён из setuptools 81+.
+setuptools<81

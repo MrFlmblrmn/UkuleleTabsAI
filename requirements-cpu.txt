@@ -1,0 +1,11 @@
+# Установка без GPU (Demucs будет работать на CPU, медленнее).
+#   uv venv --python 3.10 .venv
+#   uv pip install --python .venv/bin/python -r requirements-cpu.txt
+
+# Windows: этот же файл подходит, basic-pitch поставит onnxruntime.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch==2.6.0+cpu
+torchaudio==2.6.0+cpu
+
+-r requirements-base.txt
